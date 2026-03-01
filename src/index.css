@@ -1,0 +1,58 @@
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+:root {
+  --gd: #2B6E2B;
+  --gm: #3A8C3A;
+  --gl: #4CAF4C;
+  --gp: #E8F5E8;
+  --ga: #6DC96D;
+  --bg: #F2F4F2;
+  --soft: #E8EAE8;
+  --mid: #C4C8C4;
+  --muted: #6B726B;
+  --text: #1A1F1A;
+  --tsm: #4A524A;
+  --red: #D32F2F;
+  --redp: #FFEBEE;
+  --amb: #F59E0B;
+  --ambp: #FFFBEB;
+  --blu: #1565C0;
+  --blup: #E3F2FD;
+  --r: 16px;
+  --rs: 10px;
+  --sh: 0 2px 12px rgba(0,0,0,.08);
+  --shm: 0 4px 24px rgba(0,0,0,.12);
+}
+
+html, body, #root {
+  height: 100%;
+  background: #111;
+  font-family: 'Nunito', sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* scrollbar hide */
+* { scrollbar-width: none; }
+*::-webkit-scrollbar { display: none; }
+
+@keyframes popIn {
+  from { transform: scale(0); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.3; }
+}
+
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
